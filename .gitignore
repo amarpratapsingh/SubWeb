@@ -1,0 +1,23 @@
+# Secrets, OAuth tokens, and local database
+data/
+.env
+backend/.env
+*.db
+*.db-shm
+*.db-wal
+client_secret*.json
+token.json
+
+# Python
+backend/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Node / Frontend build
+frontend/node_modules/
+frontend/dist/
+
+# OS / Editor
+.DS_Store
